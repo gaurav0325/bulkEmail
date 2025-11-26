@@ -4,5 +4,10 @@ node_modules/
 .DS_Store
 Thumbs.db
 
+# Testing
+coverage/
+test-results/
+.jest-cache/
+
 # Local Netlify folder
 .netlify
